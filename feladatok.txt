@@ -12,15 +12,12 @@ QA analyst - tesztelő, folyamatos együttműködés és tesztelés
 designer - UI, design, kinézet megtervezése elkszítése
 
 3. feladat:
-echo "# Dolgozat_szoftteszt" >> README.md
 git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
+git add .
+git commit -m "feladatok"
+git branch    //megnézem melyiken vagyok
 git remote add origin https://github.com/PeteB-GIT/Dolgozat_szoftteszt.git
-git push -u origin main
+git push origin master
 
-git remote add origin https://github.com/PeteB-GIT/Dolgozat_szoftteszt.git
-git branch -M main
-git push -u origin main
+
 
