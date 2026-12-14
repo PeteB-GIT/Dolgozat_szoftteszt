@@ -1,0 +1,26 @@
+1. feladat:
+verziókezelő eszközök(Git, Github --> biztonsági mentések, fejlesztés története, közös munkának megkönnyítése), kommunikációs eszközök(google teams --> rendezett, tagolt kommunikációt tesz lehetővé), prototípusfejlesztő eszközök(Figma --> meggyorsítja a fejlesztés menetét, előre elkészített sablonok). Összességében más gépek összehangolását, emberek közti kommunikációt.
+4. feladat: 
+az agilis fejlesztés nem használ prototípusokat, hanem párhuzamosan csapatokkal dolgozik egy-egy kész funkció, egység megvalósításan. Értékrendje a megrendelő igényeinek gyors, hatékony kielégítése, csapatmunka, csapaton belüli összhang, változásokhoz történe reagálás. És résztvevők szerepének fontossága,Működő program a folyamatos dokumentáció felett 
+megrendelői együttműködés, a szigoró terv menetének elengedése.
+5. feladat
+befektetők - leggyakrabban pénzügyi támogatás, tőke,
+product owner - megrendelő
+scrum master - a csapat működésének a mentorálása, és a scrum akadályok kezelése
+developer - fejlesztő, program megírása
+QA analyst - tesztelő, folyamatos együttműködés és tesztelés
+designer - UI, design, kinézet megtervezése elkszítése
+
+3. feladat:
+echo "# Dolgozat_szoftteszt" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/PeteB-GIT/Dolgozat_szoftteszt.git
+git push -u origin main
+
+git remote add origin https://github.com/PeteB-GIT/Dolgozat_szoftteszt.git
+git branch -M main
+git push -u origin main
+

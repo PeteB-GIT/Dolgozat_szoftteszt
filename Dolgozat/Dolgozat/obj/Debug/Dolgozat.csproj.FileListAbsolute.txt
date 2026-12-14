@@ -1,0 +1,7 @@
+S:\Dolgozat\Dolgozat\obj\Debug\Dolgozat.csproj.AssemblyReference.cache
+S:\Dolgozat\Dolgozat\obj\Debug\Dolgozat.csproj.CoreCompileInputs.cache
+S:\Dolgozat\Dolgozat\bin\Debug\Dolgozat.exe.config
+S:\Dolgozat\Dolgozat\bin\Debug\Dolgozat.exe
+S:\Dolgozat\Dolgozat\bin\Debug\Dolgozat.pdb
+S:\Dolgozat\Dolgozat\obj\Debug\Dolgozat.exe
+S:\Dolgozat\Dolgozat\obj\Debug\Dolgozat.pdb
